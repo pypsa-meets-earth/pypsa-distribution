@@ -106,7 +106,7 @@ For a successful model run, ensure the download of essential open-source data, i
 
 Regarding topics in the enable section:
 
-- Retrive_databundle and retrive_cost_data: After the initial run, it is a good idea to set retrive databundle and cost data to false to avoid re-downloading unnecessary data.
+- Retrive_databundle and retrive_cost_data: After the initial run, it is a good idea to set retrieve databundle and cost data to false to avoid re-downloading unnecessary data.
 - Dowload_osm_data and download_osm_buildings: These two options are used to download OpenStreetMap data for the selected countries. The download_osm_method option allows you to choose the method to use to download the data. The overpass method is the default method, and currently the most effective.
 - Build_cutout: When using weather year 2013 it is advisable to set "build_cutout: false" because the precompiled cutouts are automatically downloaded with the "retrive_databundle: true". When using a weather year other than 2013 it is essential to set "build_cutout: true" to generate custom cutouts.
     Caution: when using the Build_cutout rule, it is essential to first configure the Copernicus Climate Data Store API ( read the instructions).

@@ -77,7 +77,7 @@ Version 0.0.1
 
 * Introduce gadm shape `PR #4 <https://github.com/pypsa-meets-earth/pypsa-distribution/pull/4>`__
 
-* Automatize build renewable production `PR #2 <https://github.com/pypsa-meets-earth/pypsa-distribution/pull/2>`__
+* Automate build renewable production `PR #2 <https://github.com/pypsa-meets-earth/pypsa-distribution/pull/2>`__
 
 * Workflow execution `PR #1 <https://github.com/pypsa-meets-earth/pypsa-distribution/pull/1>`__
 
