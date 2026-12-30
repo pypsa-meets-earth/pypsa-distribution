@@ -53,7 +53,7 @@ def sets_path_to_root(root_directory_name):
             break
         # if repo_name NOT current folder name for 5 levels then stop
         if n == 0:
-            print("Cant find the repo path.")
+            print("Can't find the repo path.")
         # if repo_name NOT current folder name, go one dir higher
         else:
             upper_path = os.path.dirname(os.path.abspath("."))  # name of upper folder
@@ -661,7 +661,7 @@ def get_country_from_coords(lat, lon, min_delay_seconds=1, timeout=10):
     lon : float
         Longitude
     min_delay_seconds : float (default 1s)
-        Minumum delay between requests in seconds
+        Minimum delay between requests in seconds
     timeout : float (default 10s)
         Timeout of requests in seconds
     """
@@ -689,7 +689,7 @@ def get_country_list_from_microgrids(microgrid_config, min_delay_seconds=1, time
     microgrid_config : dict
         Dictionary of the microgrid list
     min_delay_seconds : float (default 1s)
-        Minumum delay between requests in seconds
+        Minimum delay between requests in seconds
     timeout : float (default 10s)
         Timeout of requests in seconds
 

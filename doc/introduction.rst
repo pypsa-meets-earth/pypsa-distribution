@@ -21,7 +21,7 @@ Examples of possible applications of the model are:
 - **Are we missing something?**: Please let us know if you have any other ideas for applications of the model!
 
 .. image:: doc/.png
-  :alt: Exemple of application of the model
+  :alt: Example of application of the model
   :align: center
 
 

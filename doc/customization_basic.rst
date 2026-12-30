@@ -12,7 +12,7 @@ The goal of this section is to show you how to make basic settings to customize 
 First, it is worth spending a few words on the configuration file.
 This type of file is used to define and customize the settings and parameters for the execution of the workflow or process, so any customization of the tool will be performed on that file.
 Within the work folder there is always more than one configuration file, Before the first run of any rule within the code, you will see two configuration files in the folder:
-- config.distirbution.yaml
+- config.distribution.yaml
 - config.pypsa-earth.yaml.
 When you run the tool, a new file will be created in the folder: config.yaml.
 This is the file that contains all the specifications that will be executed in your simulation,
@@ -20,7 +20,7 @@ and it is therefore the file that you must take care to edit correctly.
 
 If this is the first time you have approached these matters, you may be wondering why such a complex structure, the reason being that the config.yaml file that is generated is not a file that is tracked
 differently from the other two. This makes it possible to work in such a way that the config.yaml file can be modified by the user whenever he wants to run a simulation,
-while the config.distirbution.yaml and config.pypsa-earth.yaml files are only modified when the user wants to propose structural changes to the code.
+while the config.distribution.yaml and config.pypsa-earth.yaml files are only modified when the user wants to propose structural changes to the code.
 
 
 In the next steps we will see the basic settings in order to customize the configuration file, in case you are interested in more in-depth customization, you can refer to the configuration section in the Pypsa-Earth documentation.
@@ -57,7 +57,7 @@ To perform a full simulation it will be necessary to set:
 Specify the country of interest:
 --------------------------------------
 
-Selection of the country of interest it's possible using the "coutries" argument at the top of the config file.
+Selection of the country of interest it's possible using the "countries" argument at the top of the config file.
 
 .. code:: yaml
 
@@ -147,5 +147,5 @@ This section specifies some parameters needed to generate demand profiles.
 
 This makes it possible to select the methodology adopted by the code for estimating demand.
 When "From_file" is selected, a preset consumption profile is used, which is scaled appropriately for the inhabitants of the area.
-Selecting "Ramp" makes it possible to use the RAMP tool for the generation of costumised usage profiles.
+Selecting "Ramp" makes it possible to use the RAMP tool for the generation of customised usage profiles.
 For more in-depth information, it may be useful to see the information page: https://rampdemand.org/

@@ -88,7 +88,7 @@ Documentation
    installation
    short_tutorial
 
-**Model Costumization**
+**Model Customization**
 
 * :doc:`customization_basic`
 * :doc:`Run_your_personal_case`
@@ -97,7 +97,7 @@ Documentation
 .. toctree::
    :hidden:
    :maxdepth: 2
-   :caption: Model Costumization
+   :caption: Model Customization
 
     customization_basic
     Run_your_personal_case
@@ -107,7 +107,7 @@ Documentation
 .. toctree::
    :hidden:
    :maxdepth: 2
-   :caption: Model Costumization
+   :caption: Model Customization
 
     customization_basic
 

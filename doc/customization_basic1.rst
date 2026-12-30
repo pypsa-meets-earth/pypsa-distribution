@@ -45,7 +45,7 @@ Specify the country of interest:
 --------------------------------------
 
 Currently Pypsa-Distribution is a tool under development, how soon it will be possible to use it for the study and simulation of microgrids in all countries.
-Selection of the country of interest will be possible using the "coutries" argument at the top of the config file.
+Selection of the country of interest will be possible using the "countries" argument at the top of the config file.
 
 .. code:: yaml
 
@@ -89,8 +89,8 @@ For a successful model run, ensure the download of essential open-source data, i
 
 Regarding topics in the enable section:
 
-- Retrive_databundle and retrive_cost_data: After the initial run, it is a good idea to set retrive databundle and cost data to false to avoid re-downloading unnecessary data.
-- Build_cutout: When using weather year 2013 it is advisable to set "build_cutout: false" because the precompiled cutouts are automatically downloaded with the "retrive_databundle: true". When using a weather year other than 2013 it is essential to set "build_cutout: true" to generate custom cutouts.
+- retrieve_databundle and retrieve_cost_data: After the initial run, it is a good idea to set retrieve databundle and cost data to false to avoid re-downloading unnecessary data.
+- Build_cutout: When using weather year 2013 it is advisable to set "build_cutout: false" because the precompiled cutouts are automatically downloaded with the "retrieve_databundle: true". When using a weather year other than 2013 it is essential to set "build_cutout: true" to generate custom cutouts.
     Caution: when using the Build_cutout rule, it is essential to first configure the Copernicus Climate Data Store API ( read the instructions).
     After the first run and successful custom cutout generation, build_cutout can be switched to false to avoid rebuilding the cutout.
 - Build_nature_raster: When "build_nature_raster" is configured to false, the exclusion raster for protected areas is taken from the precompiled file "data/nature.tiff" downloaded with the databundle.Conversely, if "build_nature_raster" is set to "true" the exclusion raster is calculated using the "build_nature_raster" rule.
