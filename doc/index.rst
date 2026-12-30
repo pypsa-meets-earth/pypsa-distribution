@@ -135,4 +135,3 @@ Documentation
 
    release_notes
    how_to_contribute
-
