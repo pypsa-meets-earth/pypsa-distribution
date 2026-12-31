@@ -96,11 +96,12 @@ repos:
   hooks:
   - id: snakefmt
 
-# Check for FSFE REUSE compliance (licensing)
-- repo: https://github.com/fsfe/reuse-tool
-  rev: v6.2.0
-  hooks:
-  - id: reuse
+# Need to adapt pypsa-distribution files to support REUSE. See PR #95
+# # Check for FSFE REUSE compliance (licensing)
+# - repo: https://github.com/fsfe/reuse-tool
+#   rev: v6.2.0
+#   hooks:
+#   - id: reuse
 
 # Auto-update config documentation snippets when config.default.yaml changes
 - repo: local

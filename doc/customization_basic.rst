@@ -10,17 +10,17 @@ Basic customization
 
 The goal of this section is to show you how to make basic settings to customize the configuration file and consequently the execution of the tool.
 First, it is worth spending a few words on the configuration file.
-This type of file is used to define and customize the settings and parameters for the execution of the workflow or process, so any customization of the tool will be performed on that file. 
-Within the work folder there is always more than one configuration file, Before the first run of any rule within the code, you will see two configuration files in the folder: 
-- config.distirbution.yaml 
+This type of file is used to define and customize the settings and parameters for the execution of the workflow or process, so any customization of the tool will be performed on that file.
+Within the work folder there is always more than one configuration file, Before the first run of any rule within the code, you will see two configuration files in the folder:
+- config.distribution.yaml
 - config.pypsa-earth.yaml.
 When you run the tool, a new file will be created in the folder: config.yaml.
 This is the file that contains all the specifications that will be executed in your simulation,
 and it is therefore the file that you must take care to edit correctly.
 
-If this is the first time you have approached these matters, you may be wondering why such a complex structure, the reason being that the config.yaml file that is generated is not a file that is tracked 
-differently from the other two. This makes it possible to work in such a way that the config.yaml file can be modified by the user whenever he wants to run a simulation, 
-while the config.distirbution.yaml and config.pypsa-earth.yaml files are only modified when the user wants to propose structural changes to the code.
+If this is the first time you have approached these matters, you may be wondering why such a complex structure, the reason being that the config.yaml file that is generated is not a file that is tracked
+differently from the other two. This makes it possible to work in such a way that the config.yaml file can be modified by the user whenever he wants to run a simulation,
+while the config.distribution.yaml and config.pypsa-earth.yaml files are only modified when the user wants to propose structural changes to the code.
 
 
 In the next steps we will see the basic settings in order to customize the configuration file, in case you are interested in more in-depth customization, you can refer to the configuration section in the Pypsa-Earth documentation.
@@ -31,10 +31,10 @@ It is possible to run simulations with the Pypsa Distribution tool in two modes:
 
 - tutorial mode: this is a faster simulation in which less data is used. It was created to allow users to become familiar with the tool, without necessarily having to run heavy simulations.
   Remember: For realistic case studies it will be necessary to run the tool in full configuration and not in tutorial one.
-  
+
 - full ( non-tutorial) mode: in this case a full simulation is performed and the use of committed resources is greater.
 
-Since the tutorial mode is designed only to become familiar with the tool, and not to perform analysis in a broad sense, it is possible to run the simulation in tutorial mode located in these nations: 
+Since the tutorial mode is designed only to become familiar with the tool, and not to perform analysis in a broad sense, it is possible to run the simulation in tutorial mode located in these nations:
 
 - Nigeria [NG]
 - Benin [BJ]
@@ -57,20 +57,20 @@ To perform a full simulation it will be necessary to set:
 Specify the country of interest:
 --------------------------------------
 
-Selection of the country of interest it's possible using the "coutries" argument at the top of the config file.
+Selection of the country of interest it's possible using the "countries" argument at the top of the config file.
 
 .. code:: yaml
 
     countries: ["NG"]
 
 
-Please remember,before proceeding, that as has already been mentioned, in case you are running a simulation in tutorial mode you will only be able to select one nation from NG,BJ,BW or MA; 
+Please remember,before proceeding, that as has already been mentioned, in case you are running a simulation in tutorial mode you will only be able to select one nation from NG,BJ,BW or MA;
 and that for realistic case studies it will be necessary to run the tool in full configuration
 
 Configure `coordinates`
 --------------------------
 Currently, the tool allows us to select the coverage area of interest by going to enter the coordinates of the vertices of the rectangular surface we want to be covered.
-At the end of the config.yaml file you will find the microgrid list section where you can go to enter the coordinates. 
+At the end of the config.yaml file you will find the microgrid list section where you can go to enter the coordinates.
 You can take advantage of the webb OpenStreetMap application to generate the coordinates.
 The code offers the possibility of analysing more than one area of interest at a time.
 
@@ -86,7 +86,7 @@ The code offers the possibility of analysing more than one area of interest at a
 
 Configure ``enable`` section to download/build data
 ---------------------------------------------------------
-The tool bases its operation on specific data obtained from open-source platforms. 
+The tool bases its operation on specific data obtained from open-source platforms.
 For a successful model run, ensure the download of essential open-source data, including databundle and cost data, is activated in the ``enable`` section:
 
 .. code:: yaml
@@ -99,14 +99,14 @@ For a successful model run, ensure the download of essential open-source data, i
         download_osm_method: overpass # or earth_osm
         build_cutout: false
         build_natura_raster: false  # If True, than an exclusion raster will be build
-        
+
         # If "build_cutout" : true, then environmental data is extracted according to `snapshots` date range and `countries`
           # prepare_links_p_nom: false
 
 
 Regarding topics in the enable section:
 
-- Retrive_databundle and retrive_cost_data: After the initial run, it is a good idea to set retrive databundle and cost data to false to avoid re-downloading unnecessary data.
+- Retrive_databundle and retrive_cost_data: After the initial run, it is a good idea to set retrieve databundle and cost data to false to avoid re-downloading unnecessary data.
 - Dowload_osm_data and download_osm_buildings: These two options are used to download OpenStreetMap data for the selected countries. The download_osm_method option allows you to choose the method to use to download the data. The overpass method is the default method, and currently the most effective.
 - Build_cutout: When using weather year 2013 it is advisable to set "build_cutout: false" because the precompiled cutouts are automatically downloaded with the "retrive_databundle: true". When using a weather year other than 2013 it is essential to set "build_cutout: true" to generate custom cutouts.
     Caution: when using the Build_cutout rule, it is essential to first configure the Copernicus Climate Data Store API ( read the instructions).
@@ -129,15 +129,15 @@ Likewise, the example's temporal scope can be restricted (e.g. to 7 days):
 
 .. note::
 
-    Ensure that the selected date range aligns with the dates available in the cutout dataset. If the weather data within the cutouts corresponds to the year 2013, 
+    Ensure that the selected date range aligns with the dates available in the cutout dataset. If the weather data within the cutouts corresponds to the year 2013,
     then the range of snapshots should fall within that same year.
-    In in the configuration file you will also find the variable "year" this specifies the reference year for the local population data. 
+    In in the configuration file you will also find the variable "year" this specifies the reference year for the local population data.
     It is your choice whether or not to keep the data temporally concordant
 
 specify the method of load calculation :
 -----------------------
 
-This section specifies some parameters needed to generate demand profiles. 
+This section specifies some parameters needed to generate demand profiles.
 
 .. code:: yaml
 
@@ -145,7 +145,7 @@ This section specifies some parameters needed to generate demand profiles.
         type: "From_file"
         std: "on"
 
-This makes it possible to select the methodology adopted by the code for estimating demand. 
-When "From_file" is selected, a preset consumption profile is used, which is scaled appropriately for the inhabitants of the area. 
-Selecting "Ramp" makes it possible to use the RAMP tool for the generation of costumised usage profiles. 
+This makes it possible to select the methodology adopted by the code for estimating demand.
+When "From_file" is selected, a preset consumption profile is used, which is scaled appropriately for the inhabitants of the area.
+Selecting "Ramp" makes it possible to use the RAMP tool for the generation of customised usage profiles.
 For more in-depth information, it may be useful to see the information page: https://rampdemand.org/

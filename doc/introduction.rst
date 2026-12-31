@@ -21,7 +21,7 @@ Examples of possible applications of the model are:
 - **Are we missing something?**: Please let us know if you have any other ideas for applications of the model!
 
 .. image:: doc/.png
-  :alt: Exemple of application of the model
+  :alt: Example of application of the model
   :align: center
 
 
@@ -39,7 +39,7 @@ The following image represents the workflow performed by snakemake.
   :alt: Workflow Diagram
   :align: center
 
-The blocks represent the individual rules which are required to create the file networks/elec_s_128.nc. Each rule requires scripts (e.g. Python) 
+The blocks represent the individual rules which are required to create the file networks/elec_s_128.nc. Each rule requires scripts (e.g. Python)
 to convert inputs to outputs. The arrows indicate the outputs from preceding rules which a particular rule takes as input data.
 
 Folder structure
