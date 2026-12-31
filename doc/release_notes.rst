@@ -31,7 +31,7 @@ Version 0.0.3
 **Minor Changes and bug-fixing**
 
 * Bug-fix brown field mode `PR #90 <https://github.com/pypsa-meets-earth/pypsa-distribution/pull/90>`__
-* A fix to download osm data with the post method `PR #87 <https://github.com/pypsa-meets-earth/pypsa-distribution/pull/87>`__
+* A fix to download osm data with the post method `PR #87 <https://github.com/pypsa-meets-earth/pypsa-distribution/pull/87>`__ and `PR #94 <https://github.com/pypsa-meets-earth/pypsa-distribution/pull/94>`__
 * Submodule pypsa-earth update and bug-fixing `PR #80 <https://github.com/pypsa-meets-earth/pypsa-distribution/pull/80>`__  and `PR #82 <https://github.com/pypsa-meets-earth/pypsa-distribution/pull/82>`__
 * Introduce changes to make the brown field approach fully functional. `PR #79 <https://github.com/pypsa-meets-earth/pypsa-distribution/pull/79>`__
 
